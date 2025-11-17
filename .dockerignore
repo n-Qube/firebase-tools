@@ -1,0 +1,35 @@
+# Node modules (will be installed via npm ci)
+node_modules
+npm-debug.log
+
+# Git files
+.git
+.gitignore
+
+# Documentation and development files
+*.md
+docs/
+.github/
+
+# Test files
+test/
+*.test.js
+*.test.ts
+coverage/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build artifacts (will be generated during docker build)
+lib/
+
+# Environment files
+.env
+.env.*
+
+# macOS files
+.DS_Store
